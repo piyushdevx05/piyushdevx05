@@ -1,16 +1,56 @@
-## Hi there 👋
+👋 Hi, I’m Piyush Dewangan
 
-<!--
-**piyushdevx05/piyushdevx05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Full Stack Developer | Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I’m passionate about software development and building modern, responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🔭 Currently learning and building Java Full Stack projects.
+* 🌱 Improving my skills in Java, Spring Boot and React.
+* 💡 Interested in problem-solving and real-world software development.
+* 🎯 Working towards becoming a skilled Software Engineer.
+* 🤝 Open to learning, collaboration and new opportunities.
+
+🛠️ Tech Stack
+
+Languages
+
+* Java
+* JavaScript
+* HTML5
+* CSS3
+
+Frontend
+
+* React.js
+* Bootstrap
+* JavaScript
+* Angular
+
+Backend
+
+* Core Java
+* Advanced Java
+* Spring Boot
+* Spring Ai
+
+Database
+
+* MySQL
+* MongoDB
+* PostgreSQL
+
+Tools
+
+* Git & GitHub
+* VS Code
+* Eclipse
+* IntelliJ IDEA
+
+📊 GitHub Statistics
+
+🤝 Connect With Me
+* 🐙 GitHub: @piyushdevx05
+
+⸻
+
+⭐ Code. Learn. Build. Repeat.
